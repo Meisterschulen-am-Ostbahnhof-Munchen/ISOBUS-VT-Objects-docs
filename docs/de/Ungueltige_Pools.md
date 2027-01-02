@@ -46,6 +46,8 @@ Auch wenn der Pool syntaktisch korrekt ist, kann er abgelehnt werden, wenn er di
 -   **Zu viele Objekte:** Einige ältere VTs haben Limits für die absolute Anzahl an Objekten (z. B. max. 65534, was durch das 16-Bit ID-Feld vorgegeben ist, aber reale Limits liegen oft niedriger).
 -   **Softkey-Limit:** Eine Softkey-Maske, die mehr Keys definiert, als das VT verwalten kann (obwohl Paging vorgeschrieben ist, gibt es oft harte Limits).
 
+Die Meldung „Unbekannter Objekttyp“ von Pool Maker bei einer `.iop` deutet meist auf eine abweichende Objektlänge hin, siehe [Pool Maker](Pool-Maker.md).
+
 ## Tipps zur Fehlersuche
 
 Wenn das VT beim Laden "Object Pool Error" meldet:

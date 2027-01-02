@@ -1,13 +1,13 @@
 # Pool Maker
 
-Pool Maker builds an ISOBUS object pool (`.iop`) from a project and validates it. According to the Pool Maker development the statements on this page describe the program; they have not been verified by the documentation. Details, installation and usage are in the public repository: [pool-maker](https://github.com/Meisterschulen-am-Ostbahnhof-Munchen/pool-maker).
+Pool Maker builds an ISOBUS object pool (`.iop`) from a project and validates it. The statements on this page come from the Pool Maker development, where they have been checked against the program code. Details, installation and usage are in the public repository: [pool-maker](https://github.com/Meisterschulen-am-Ostbahnhof-Munchen/pool-maker).
 
 ## JVER.xml
 
-The file `JVER.xml` lies next to the `.jvp`. As long as nothing is entered in `poolmaker.toml`, Pool Maker reads from it:
+The file `JVER.xml` lies next to the `.jvp`. Pool Maker reads from it:
 
-- the dimensions of mask and softkeys (`MaskWidth`, `MaskHeight`, `KeyWidth`, `KeyHeight`)
-- the arrangement of the softkeys
+- the dimensions of mask and softkeys (`MaskWidth`, `MaskHeight`, `KeyWidth`, `KeyHeight`): they always come from `JVER.xml` if it is present. `[display]` in `poolmaker.toml` applies only if `JVER.xml` is missing and does not override it.
+- the arrangement of the softkeys: here the entries under `[softkeys]` in `poolmaker.toml` take precedence. `JVER.xml` only supplies what is missing there.
 
 If the dimensions are missing completely, the build aborts. The message says (in German): "Die Masse von Maske und Softkeys fehlen. Sie stehen in der JVER.xml neben dem Projekt oder in der poolmaker.toml unter [display]" (the dimensions of mask and softkeys are missing; they are in the JVER.xml next to the project or in poolmaker.toml under [display]). The user interface then assumes 480x480 (mask) and 80x80 (softkeys) and warns.
 

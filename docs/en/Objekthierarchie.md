@@ -65,6 +65,7 @@ Alarm masks are used to display warnings.
 | Child Object                                               | Min. VT version |
 | :--------------------------------------------------------- | :-------------- |
 | Working Set object (ID 0)                                  | 3               |
+| Container object (ID 3)                                    | 2               |
 | Output String object (ID 11)                               | 2               |
 | Output Number object (ID 12)                               | 2               |
 | Output List object (ID 37)                                 | 4               |
@@ -386,6 +387,7 @@ Defines assignments of labels to objects.
 | Soft Key Mask object (ID 4)                                | 4               |
 | Key object (ID 5)                                          | 4               |
 | Button object (ID 6)                                       | 4               |
+| Key Group object (ID 35)                                   | 4               |
 | Input Boolean object (ID 7)                                | 4               |
 | Input String object (ID 8)                                 | 4               |
 | Input Number object (ID 9)                                 | 4               |
@@ -410,22 +412,22 @@ Defines assignments of labels to objects.
 | Line Attributes object (ID 24)                             | 5               |
 | Fill Attributes object (ID 25)                             | 5               |
 | Input Attributes object (ID 26)                            | 5               |
-| Extended Input Attributes object (ID 41)                   | 5               |
-| Color Map object (ID 42)                                   | 5               |
+| Extended Input Attributes object (ID 38)                   | 5               |
+| Color Map object (ID 39)                                   | 5               |
 | Object Label Reference List object (ID 40)                 | 5               |
 | Object Pointer object (ID 27)                              | 5               |
-| External Object Definition object (ID 45)                  | 5               |
-| External Reference NAME object (ID 46)                     | 5               |
+| External Object Definition object (ID 41)                  | 5               |
+| External Reference NAME object (ID 42)                     | 5               |
 | External Object Pointer object (ID 43)                     | 5               |
-| Macro object (ID 47)                                       | 5               |
+| Macro object (ID 28)                                       | 5               |
 | Auxiliary Function Type 1 object (ID 29)                   | 5               |
 | Auxiliary Input Type 1 object (ID 30)                      | 5               |
 | Auxiliary Function Type 2 object (ID 31)                   | 4               |
 | Auxiliary Input Type 2 object (ID 32)                      | 4               |
 | Auxiliary Control Designator Type 2 Object Pointer (ID 33) | 5               |
-| Color Palette object (ID 49)                               | 6               |
-| Graphic Data object (ID 50)                                | 6               |
-| Working Set Special Controls object (ID 51)                | 6               |
+| Color Palette object (ID 45)                               | 6               |
+| Graphic Data object (ID 46)                                | 6               |
+| Working Set Special Controls object (ID 47)                | 6               |
 
 ## Parent: Animation object (ID 44)
 
@@ -445,7 +447,6 @@ Sequence of objects.
 | Output Linear Bar Graph object (ID 18) | 5               |
 | Output Arched Bar Graph object (ID 19) | 5               |
 | Graphics Context object (ID 36)        | 5               |
-| Animation object (ID 44)               | 5               |
 | Picture Graphic object (ID 20)         | 5               |
 | Scaled Graphic object (ID 48)          | 6               |
 | Object Pointer object (ID 27)          | 5               |
